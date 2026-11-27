@@ -8,7 +8,6 @@ Three.js (WebGL) para a cena 3D, interface 100% HTML/CSS, assets reais (modelos,
 ## Rodar
 
 ```bash
-cd tennis-game
 npm install
 npm run dev          # http://localhost:5173
 ```
