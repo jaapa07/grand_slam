@@ -1,11 +1,12 @@
 # GRAND SLAM ARCADE — Circuito de Ouro
 
-Jogo de tênis arcade 3D original, feito a partir de `docs/GAME_SPEC.md`.
+Jogo de tênis arcade 3D original, feito a partir do `tennis-game-spec/GAME_SPEC.md`.
 Three.js (WebGL) para a cena 3D, interface 100% HTML/CSS, assets reais (modelos, animações, texturas, HDRIs, sons e música).
 
 ## Rodar
 
 ```bash
+cd tennis-game
 npm install
 npm run dev          # http://localhost:5173
 ```
@@ -44,6 +45,13 @@ No celular aparecem botões de toque automaticamente.
 
 **Dica:** aperte o golpe *antes* da bola chegar. Quanto mais cedo, mais forte e preciso. Enquanto carrega, o tenista se posiciona sozinho em parte.
 
+## Modos
+
+- **Circuito (carreira):** crie seu tenista (nome, país, corpo, cabelo, pele e cores) e suba do nº 300 ao nº 1. A temporada tem Challengers, GOLD 250/500/1000 e Grand Slams, em simples e duplas, com ranking mínimo para entrar, chave por rodadas, pontos, prêmios e títulos. Entre os torneios há amistosos (jogo único), treino e evolução de atributos. O progresso fica salvo.
+- **Exibição:** simples ou duplas, 1P vs COM ou 1P vs 2P.
+- **Arcade** e **Treino**.
+- **Câmeras (Opções):** TV alta (padrão), clássica arcade e atrás do jogador.
+
 ## O que tem
 
 - **Modos:** Arcade (5 partidas + chefe final "El Muro", que é desbloqueado), Exibição (1P vs COM ou 1P vs 2P, arena, games, sets e dificuldade livres), Treino (precisão com alvos, combo e recorde).
@@ -72,12 +80,3 @@ tests/     regras e física (vitest)
 ```
 
 Créditos e licenças: `public/assets/CREDITS.md`, também dentro do jogo.
-
-## Animações de captura de movimento (opcional)
-
-O saque por arremesso e o forehand potente usam animações do Mixamo convertidas para o esqueleto dos tenistas.
-Pela licença do Mixamo os arquivos não ficam no repositório. Sem eles o jogo usa as animações padrão. Para gerar:
-
-1. Baixe do Mixamo (FBX Binary, With Skin, 30 fps): Baseball Pitching, Baseball Hit e Baseball Idle.
-2. Salve como `public/mixamo-src/pitching.fbx`, `hit.fbx` e `idle.fbx`.
-3. Com `npm run dev` rodando: `node tools/retarget.cjs '[{"file":"pitching","name":"pitch"},{"file":"idle","name":"bb_idle"},{"file":"hit","name":"bb_hit"}]' public/assets/models/mixamo_clips.json`
