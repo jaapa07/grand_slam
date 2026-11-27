@@ -12,7 +12,7 @@ sc.add(new THREE.HemisphereLight('#fff','#556',1.5)); const d=new THREE.Directio
 const n = PLAYERS.length;
 const cam = new THREE.PerspectiveCamera(30, innerWidth/innerHeight, 0.1, 100);
 const zoom = +(q.get('zoom')||1);
-cam.position.set(0, 1.2, 14/zoom); cam.lookAt(0, 1.0, 0);
+cam.position.set(+(q.get('cx')||0), +(q.get('cy')||1.2), 14/zoom); cam.lookAt(+(q.get('cx')||0), +(q.get('ly')||1.0), 0);
 const anim = q.get('anim')||'idle'; const t = +(q.get('t')||0.3);
 PLAYERS.forEach((p, i) => {
   const a = new Athlete(p); sc.add(a.root);
