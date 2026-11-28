@@ -34,7 +34,7 @@ Outros comandos: `npm test` (regras e física), `npm run typecheck`, `npm run bu
 | Ação | Teclado | Controle |
 |---|---|---|
 | Mover | WASD / setas | analógico / direcional |
-| Golpe (top spin) | J ou Espaço | A |
+| Golpe (top spin) — segure para mais força | J ou Espaço | A |
 | Slice (↓ + slice = deixadinha) | K | B |
 | Lob | L | X / Y |
 | Saque | golpe para lançar, golpe de novo no topo do medidor | A |
